@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//violsite//concerts//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-05-1800-vd0ag0@violsite
+DTSTAMP:20261205T150000Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Времена года Вивальди — Елена Шпаги
+ на
+LOCATION:Библиотека-читальня им.Пушкина\, Мос
+ ква
+DESCRIPTION:Билеты: https://afisha.yandex.ru/moscow/concert/vivaldi-p
+ ri-svechakh-vremena-goda-dlia-skripki-i-klavesina\n\nhttps://since85stas.g
+ ithub.io/violsite-staging/concerts/
+URL:https://since85stas.github.io/violsite-staging/concerts/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Времена года Вивальди — Елена Шпа
+ гина
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//violsite//concerts//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026-12-11-1800-ywwgml@violsite
+DTSTAMP:20261211T150000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T170000Z
+SUMMARY:Kogan-fest — Елена Шпагина
+LOCATION:Музыкальный колледж\, Архангельск
+DESCRIPTION:https://since85stas.github.io/violsite-staging/concerts/
+URL:https://since85stas.github.io/violsite-staging/concerts/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kogan-fest — Елена Шпагина
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

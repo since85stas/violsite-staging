@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//violsite//concerts//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-07-1800-ye0pbi@violsite
+DTSTAMP:20270307T150000Z
+DTSTART:20270307T150000Z
+DTEND:20270307T170000Z
+SUMMARY:Елена Шпагина: концерт
+LOCATION:Церковь святого Розария\, Владимир
+DESCRIPTION:https://since85stas.github.io/violsite-staging/concerts/
+URL:https://since85stas.github.io/violsite-staging/concerts/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Елена Шпагина: концерт
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

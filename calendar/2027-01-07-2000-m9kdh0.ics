@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//violsite//concerts//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-07-2000-m9kdh0@violsite
+DTSTAMP:20270107T170000Z
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+SUMMARY:Елена Шпагина: концерт
+LOCATION:Музыкальная квартира на Тверской\, М
+ осква
+DESCRIPTION:Билеты: https://68e511b81e7d51132cb984d0.ticketscloud.org
+ /e/6b08432a0ea2ba356fc0bbc0?partner_id=68e511b81e7d51132cb984d0#\n\nhttps:
+ //since85stas.github.io/violsite-staging/concerts/
+URL:https://since85stas.github.io/violsite-staging/concerts/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Елена Шпагина: концерт
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
