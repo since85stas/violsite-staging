@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//violsite//concerts//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-06-1900-1e70mhk@violsite
+DTSTAMP:20270206T160000Z
+DTSTART:20270206T160000Z
+DTEND:20270206T180000Z
+SUMMARY:Ведьмы\,музы и фурии — Елена Шпагина
+LOCATION:Библиотека-читальня им.Тургенева\, М
+ осква
+DESCRIPTION:Билеты: https://68e511b81e7d51132cb984d0.ticketscloud.org
+ /e/6b25185eece2c2ba3814de78?partner_id=68e511b81e7d51132cb984d0\n\nhttps:/
+ /since85stas.github.io/violsite-staging/concerts/
+URL:https://since85stas.github.io/violsite-staging/concerts/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ведьмы\,музы и фурии — Елена Шпаги
+ на
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
